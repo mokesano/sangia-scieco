@@ -47,4 +47,3 @@ echo '<!DOCTYPE html>
     <p>Maaf, halaman yang Anda cari tidak dapat ditemukan.</p>
 </body>
 </html>';
-
